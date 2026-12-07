@@ -44,6 +44,9 @@ TagManager:
   - name: Background
     uniqueID: 2609571593
     locked: 0
+  - name: Player
+    uniqueID: 1460042757
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
