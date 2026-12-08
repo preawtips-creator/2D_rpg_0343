@@ -6,12 +6,13 @@ public class CameraController : MonoBehaviour
     [SerializeField]
     private Camera cam;
 
-    []
-    
-    public static CameraController
+    [SerializeField]
+    private Transform target;
+
+    public static CameraController instance;
     private void Awake()
     {
-        Instance = this;
+        instance = this;
     }
     void Start()
     {
